@@ -4,7 +4,7 @@ I build web products end to end, from the first screen to the backend and AI beh
 
 ## Products
 
-**[BackpackerAI](https://backpackerai.app)** · Live beta
+**[Backpackerai](https://backpackerai.app)** · Live beta
 
 Plan a trip around your budget, pace, and must-haves. Get a day-by-day route with estimated costs at each stop.
 
