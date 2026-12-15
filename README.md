@@ -2,11 +2,17 @@
 
 I build web products end to end, from the first screen to the backend and AI behind it.
 
+[X](https://x.com/YashNautiyal_) · [LinkedIn](https://www.linkedin.com/in/yash-nautiyal-89340528b)
+
 ## Products
 
 **[Backpackerai](https://backpackerai.app)** · Live beta
 
 Plan a trip around your budget, pace, and must-haves. Get a day-by-day route with estimated costs at each stop.
+
+**[TurfEarth](https://turfearth.live)** · Live
+
+A cozy 3D village in your browser. Wear your banner as a cape and bop other players for theirs.
 
 ## Open source
 
